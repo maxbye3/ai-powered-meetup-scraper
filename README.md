@@ -39,6 +39,10 @@ TOGETHER_API_KEY=your_actual_api_key_here
 ### Run the Test App
 
 ```bash
+source .venv/bin/activate
+```
+
+```bash
 python meetup_scraper.py
 ```
 
@@ -80,21 +84,13 @@ The app returns a JSON array of events:
 ## Cost Efficiency
 
 - **Together.ai Llama 3 8B**: $0.10 per 1M tokens
-- **$5 trial credit**: Process ~50M tokens
 - **Much cheaper than OpenAI**: 300x cost savings vs GPT-4!
-
-## Troubleshooting
 
 ### Common Issues
 
 1. **Missing API Key**: Make sure your `.env` file has the correct `TOGETHER_API_KEY`
 2. **Network Errors**: Check your internet connection and try again
 3. **JSON Parse Errors**: The AI sometimes returns malformed JSON - the app will show the raw response for debugging
-
-### Getting Help
-
-- Check Together.ai documentation: [docs.together.ai](https://docs.together.ai/)
-- Verify your API key works at [api.together.ai](https://api.together.ai/)
 
 ## License
 
